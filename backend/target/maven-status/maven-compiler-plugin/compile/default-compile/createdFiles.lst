@@ -1,0 +1,11 @@
+com\skillswap\repository\TradeRepository.class
+com\skillswap\controller\UserController.class
+com\skillswap\service\TradeService.class
+com\skillswap\controller\TradeController.class
+com\skillswap\strategy\TradeEquityStrategy.class
+com\skillswap\SkillSwapApplication.class
+com\skillswap\repository\UserRepository.class
+com\skillswap\strategy\ValueBasedEquityStrategy.class
+com\skillswap\strategy\SimpleEquityStrategy.class
+com\skillswap\model\AppUser.class
+com\skillswap\model\Trade.class

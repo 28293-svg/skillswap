@@ -1,0 +1,11 @@
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\repository\UserRepository.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\strategy\SimpleEquityStrategy.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\controller\UserController.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\SkillSwapApplication.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\controller\TradeController.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\model\Trade.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\service\TradeService.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\strategy\TradeEquityStrategy.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\model\AppUser.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\repository\TradeRepository.java
+C:\Users\HP\skillswap\backend\src\main\java\com\skillswap\strategy\ValueBasedEquityStrategy.java
